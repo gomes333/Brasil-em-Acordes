@@ -72,7 +72,7 @@ Brasil_em_Acordes/
 **Localmente:** baixe o repositório e abra o arquivo `index.html` no navegador.
 
 **Online:** o site está publicado com o GitHub Pages em
-👉 https://gomes333.github.io/Brasil_em_Acordes/
+👉  https://gomes333.github.io/Brasil-em-Acordes/
 
 ## 🔮 Próximos passos
 
