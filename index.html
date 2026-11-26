@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brasil em Acordes — A história da música brasileira</title>
+<meta name="description" content="Linha do tempo, gêneros, artistas, playlists e quiz sobre a música brasileira: MPB, sertanejo, funk e trap.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🎶</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#2a1033;--bg2:#3b1749;--ink:#fff1dc;--mute:#e0bfd8;--line:#5d2d70;--mag:#ff4f93;--ora:#ff8a24;--yel:#ffc933;--teal:#22c0b2;--dk:#2a1033;
+--d:'Fraunces',Georgia,serif;--b:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--b);display:grid;grid-template-columns:230px 1fr}
+h1,h2,h3{font-family:var(--d);margin:0;line-height:1.02}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.side{position:sticky;top:0;height:100vh;padding:30px 24px;background:var(--bg2);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:26px}
+.brand{font:900 1.7rem/1 var(--d)}
+.side nav{display:flex;flex-direction:column;gap:4px}
+.side small{color:var(--yel);font-weight:600;margin:16px 0 2px}
+.side a{text-decoration:none;color:var(--mute);padding:5px 0;font-weight:600}.side a:hover{color:var(--ink)}
+.stripe{height:8px;border-radius:8px;background:linear-gradient(90deg,var(--mag) 25%,var(--ora) 0 50%,var(--yel) 0 75%,var(--teal) 0)}
+main{min-width:0}
+section{padding:80px clamp(22px,5vw,64px)}
+section>*{max-width:980px}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:900;margin-bottom:14px}
+h2+.stripe{width:120px;margin-bottom:20px}
+.lead{color:var(--mute);max-width:58ch;margin:0 0 34px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;min-height:100vh;padding:60px clamp(22px,5vw,64px);background:radial-gradient(circle at 85% 45%,#6a2272 0,transparent 55%)}
+.hero>*{max-width:none}
+.hero h1{font-size:clamp(3.2rem,9vw,7rem);font-weight:900;letter-spacing:-.02em}
+.hero h1 span{display:block;font-style:italic;font-weight:600;margin-left:.5em}
+.hero p{font-size:1.2rem;max-width:46ch;margin:26px 0}
+.btn{display:inline-block;background:var(--yel);color:var(--dk);font-weight:600;padding:14px 26px;border-radius:999px;text-decoration:none;border:0}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.vinyl{width:min(100%,430px);aspect-ratio:1;margin:auto;border-radius:50%;position:relative;box-shadow:0 24px 70px #0009;animation:spin 16s linear infinite;
+background:repeating-radial-gradient(circle,#140818 0 3px,#210d29 3px 6px)}
+.vinyl::before{content:"";position:absolute;inset:32%;border-radius:50%;background:conic-gradient(var(--mag),var(--ora),var(--yel),var(--teal),var(--mag))}
+.vinyl::after{content:"";position:absolute;inset:48.5%;border-radius:50%;background:var(--bg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tl{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.tr button{display:grid;grid-template-columns:2.4rem 4.8rem 1fr auto;gap:10px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 8px}
+.tr button:hover{background:#ffffff0d}
+.tr b{color:var(--mute);font-weight:400}
+.tr em{font:900 1.4rem var(--d);font-style:normal;color:var(--yel)}
+.tr:nth-child(4n+2) em{color:var(--ora)}.tr:nth-child(4n+3) em{color:var(--mag)}.tr:nth-child(4n) em{color:var(--teal)}
+.tr span{font-weight:600;font-size:1.1rem}
+.tr i{font-style:normal;color:var(--mag);transition:transform .2s}
+.tr p{display:none;grid-column:2/-1;margin:4px 0 0;color:var(--mute)}
+.tr.open p{display:block}.tr.open i{transform:rotate(90deg)}
+.genres{display:flex;gap:14px;max-width:1100px}
+.gen{flex:1;min-height:400px;border-radius:22px;color:var(--dk);transition:flex .45s;overflow:hidden;display:flex;flex-direction:column}
+.gen.open{flex:3.4}
+.gen:nth-child(1){background:var(--mag)}.gen:nth-child(2){background:var(--ora)}.gen:nth-child(3){background:var(--yel)}.gen:nth-child(4){background:var(--teal)}
+.gen>button{display:flex;justify-content:space-between;align-items:flex-start;background:none;border:0;color:inherit;padding:22px;text-align:left}
+.gen h3{font-size:2rem;font-weight:900}.gen>button span{font:900 1.8rem var(--d)}
+.gb{display:none;padding:0 22px 24px}.gen.open .gb{display:block}
+.gb dt{font-weight:600;margin-top:12px;text-decoration:underline}.gb dd{margin:0}
+.gb .fact{margin-top:18px;padding:12px 16px;background:#2a103322;border-radius:12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.chips button{background:transparent;border:2px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:600}
+.chips button[aria-pressed=true]{background:var(--yel);color:var(--dk);border-color:var(--yel)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(235px,1fr))}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card .in{padding:18px 20px 20px}.card h3{font-size:1.4rem}.card p{color:var(--mute);margin:8px 0}
+.cover{aspect-ratio:1.25;display:grid;place-items:center;font:900 4.5rem var(--d);color:var(--dk);position:relative;overflow:hidden}
+.cover::after{content:"";position:absolute;width:70%;aspect-ratio:1;right:-22%;bottom:-30%;border-radius:50%;border:14px solid #2a103333}
+.g-MPB{background:var(--mag)}.g-Sertanejo{background:var(--ora)}.g-Funk{background:var(--yel)}.g-Trap{background:var(--teal)}
+details summary{cursor:pointer;font-weight:600;color:var(--yel)}details ul{margin:8px 0 0;padding-left:20px}
+.pl{display:flex;flex-direction:column;gap:6px;padding:22px;border-left:8px solid var(--mag)}
+.pl:nth-child(4n+2){border-color:var(--ora)}.pl:nth-child(4n+3){border-color:var(--yel)}.pl:nth-child(4n){border-color:var(--teal)}
+.pl a{color:var(--yel);font-weight:600}.pl p{margin:0}
+.cu{padding:22px;border-radius:18px;color:var(--dk)}.cu p{margin:8px 0 0}
+.cu:nth-child(4n+1){background:var(--yel)}.cu:nth-child(4n+2){background:var(--teal)}.cu:nth-child(4n+3){background:var(--mag)}.cu:nth-child(4n){background:var(--ora)}
+.quiz{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:32px;max-width:760px}
+.dots{display:flex;gap:6px;margin-bottom:24px}.dots i{flex:1;height:8px;border-radius:8px;background:var(--line)}.dots i.on{background:var(--yel)}
+.q{font:900 1.7rem/1.2 var(--d);margin-bottom:18px}
+.opt{display:block;width:100%;text-align:left;background:transparent;border:2px solid var(--line);border-radius:12px;padding:13px 16px;margin-bottom:10px}
+.opt:hover:not(:disabled){border-color:var(--yel)}
+.opt.ok{border-color:var(--teal);background:#22c0b233}.opt.no{border-color:var(--mag);background:#ff4f9333}
+.fb{min-height:3.2em;color:var(--mute)}
+.score{font:900 5rem var(--d);color:var(--yel)}
+footer{border-top:1px solid var(--line);padding:36px clamp(22px,5vw,64px);color:var(--mute);font-size:.95rem}
+@media(max-width:860px){body{display:block}
+.side{height:auto;flex-direction:row;align-items:center;padding:10px 16px;overflow-x:auto;z-index:9;gap:18px}
+.brand{font-size:1.1rem;white-space:nowrap}.side nav{flex-direction:row;gap:14px;white-space:nowrap}.side small,.side .stripe{display:none}
+.hero{grid-template-columns:1fr;min-height:auto}.vinyl{width:65%}
+.genres{flex-direction:column}.gen,.gen.open{min-height:0}.quiz{padding:22px}section{padding-block:56px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<aside class="side"><div class="brand">Brasil<br>em Acordes</div><div class="stripe"></div>
+<nav><small>Lado A</small><a href="#linha">Linha do tempo</a><a href="#generos">Gêneros</a>
+<small>Lado B</small><a href="#artistas">Artistas</a><a href="#playlists">Playlists</a><a href="#curiosidades">Curiosidades</a><a href="#quiz">Quiz</a></nav></aside>
+<main>
+<header class="hero"><div><h1>Brasil<span>em Acordes</span></h1>
+<p>Do lundu ao trap, mais de um século de música brasileira: gêneros, artistas, discos que mudaram tudo e um quiz para testar o que você sabe.</p>
+<a class="btn" href="#linha">Começar pela história</a><a class="btn alt" href="#quiz">Ir direto ao quiz</a></div>
+<div class="vinyl" role="img" aria-label="Disco de vinil girando"></div></header>
+
+<section id="linha"><h2>Linha do tempo</h2><div class="stripe"></div><p class="lead">Como um disco: cada marco é uma faixa. Clique para ler a história por trás dela.</p><ol class="tl" id="tl"></ol></section>
+<section id="generos"><h2>Os gêneros</h2><div class="stripe"></div><p class="lead">Quatro universos sonoros que moldaram o país. Clique em um para abrir.</p><div class="genres" id="genres"></div></section>
+<section id="artistas"><h2>Artistas e discografias</h2><div class="stripe"></div><p class="lead">Dez nomes essenciais, com os álbuns para começar a ouvir.</p><div class="chips" id="chips"></div><div class="grid" id="artists"></div></section>
+<section id="playlists"><h2>Playlists temáticas</h2><div class="stripe"></div><p class="lead">Cada card abre uma busca no Spotify com o tema escolhido.</p><div class="grid" id="pls"></div></section>
+<section id="curiosidades"><h2>Curiosidades</h2><div class="stripe"></div><p class="lead">Histórias que quase nunca aparecem nos livros.</p><div class="grid" id="curio"></div></section>
+<section id="quiz"><h2>Quiz musical</h2><div class="stripe"></div><p class="lead">10 perguntas. Responda e veja a explicação na hora.</p><div class="quiz" id="quizbox"></div></section>
+<footer>Projeto educativo feito com HTML, CSS e JavaScript puro. Conteúdo resumido para fins de estudo.<br>Criado por <a href="https://github.com/SEU-USUARIO">SEU NOME</a> · <a href="https://github.com/SEU-USUARIO/brasil-em-acordes">código no GitHub</a></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const TL=[
+["1899","Ô Abre-Alas","Chiquinha Gonzaga, pianista e maestrina, compõe a marchinha que se torna a primeira música feita especialmente para o carnaval."],
+["1916","Pelo Telefone","Registrada por Donga e Mauro de Almeida, é lembrada como o primeiro samba gravado, e leva o gênero para o disco e o rádio."],
+["1930s","Era de Ouro do rádio","Carmen Miranda, Noel Rosa, Cartola e Orlando Silva transformam o rádio no grande palco da música popular."],
+["1958","Chega de Saudade","O violão de João Gilberto com Tom Jobim e Vinicius de Moraes inaugura a bossa nova, que conquista o mundo."],
+["1967","Tropicália","Caetano Veloso, Gilberto Gil, Gal Costa, Tom Zé e Os Mutantes misturam guitarra elétrica, poesia e vanguarda."],
+["1970s","MPB contra a censura","Durante a ditadura (1964–1985), Chico Buarque, Elis Regina e Milton Nascimento usam metáforas para driblar a censura."],
+["1980s","Rock Brasil","Legião Urbana, Titãs, Paralamas do Sucesso e Barão Vermelho lotam estádios com letras sobre juventude e política."],
+["1990s","Rap, sertanejo e funk","Os Racionais lançam Sobrevivendo no Inferno em 1997, as duplas sertanejas dominam o rádio e os bailes funk crescem nas periferias."],
+["2011","Ai Se Eu Te Pego","Michel Teló leva o sertanejo universitário para as paradas de dezenas de países."],
+["2010s","Feminejo, trap e pop global","Marília Mendonça muda o sertanejo, o trap chega às periferias e Anitta mira o mercado internacional."],
+["2020s","Streaming e fusão","Funk, trap, sertanejo e pop se misturam, e o streaming transforma qualquer garagem em estúdio."]
+];
+const G={
+"MPB":{t:"MPB",o:"Surge nos anos 1960 da fusão entre samba, bossa nova, canção de protesto e influências do rock e do jazz.",c:"Letras poéticas, harmonias sofisticadas e forte identidade brasileira.",n:"Chico Buarque, Caetano Veloso, Elis Regina, Gilberto Gil, Milton Nascimento",f:"Festivais de música da TV, como o da Record, lançaram vários dos maiores nomes do gênero."},
+"Sertanejo":{t:"Sertanejo",o:"Nasce da música caipira do interior paulista, mineiro e goiano; as primeiras gravações caipiras são de 1929, com Cornélio Pires.",c:"Duplas vocais, viola e violão, que depois ganharam guitarras, bateria e pop. Hoje divide-se em raiz, romântico e universitário.",n:"Tonico e Tinoco, Chitãozinho & Xororó, Leandro & Leonardo, Marília Mendonça",f:"Marília Mendonça ficou conhecida como rainha da sofrência e abriu espaço para o feminejo."},
+"Funk":{t:"Funk carioca",o:"Chega aos bailes do Rio nos anos 1980 e 1990 com a batida do Miami bass e logo ganha letras e identidade próprias.",c:"Batida marcada, vozes faladas ou cantadas e produção digital. Vai do funk de raiz ao funk melody, consciente e ostentação.",n:"MC Marcinho, Cidinho & Doca, Anitta, MC Kevinho, Ludmilla",f:"O funk virou um dos sons brasileiros mais ouvidos no exterior."},
+"Trap":{t:"Trap",o:"Nascido em Atlanta, nos Estados Unidos, o trap ganhou o Brasil a partir dos anos 2010 pelas mãos de rappers e produtores jovens.",c:"Bateria com hi-hats rápidos, graves pesados e vozes com efeito. Mistura rap, funk e melodias pop.",n:"Matuê, Filipe Ret, Orochi, Djonga, Emicida (rap)",f:"O trap nacional tem forte ligação com a produção independente e as redes sociais."}
+};
+const A=[
+["Chico Buarque","MPB","Compositor, escritor e dramaturgo nascido em 1944. Suas letras driblaram a censura e retratam o Brasil com ironia e lirismo.",["Construção (1971)","Meus Caros Amigos (1976)"]],
+["Caetano Veloso","MPB","Baiano nascido em 1942, um dos líderes da Tropicália. Já passou do samba-canção ao rock e ao experimentalismo.",["Transa (1972)","Estrangeiro (1989)"]],
+["Elis Regina","MPB","Considerada por muitos a maior cantora do país (1945–1982). Interpretava como ninguém Gilberto Gil, Milton e Belchior.",["Elis & Tom (1974)","Falso Brilhante (1976)"]],
+["Gilberto Gil","MPB","Cantor, compositor e guitarrista baiano. Foi um dos nomes da Tropicália e ministro da Cultura entre 2003 e 2008.",["Refavela (1977)","Realce (1979)"]],
+["Milton Nascimento","MPB","Mineiro de voz inconfundível e líder do Clube da Esquina, que misturou música mineira, jazz e rock.",["Clube da Esquina (1972)"]],
+["Marília Mendonça","Sertanejo","Goiana (1995–2021), foi a grande voz feminina do sertanejo, com letras diretas sobre amor e relacionamentos.",["Realidade (2016)","Todos os Cantos (2019)"]],
+["Anitta","Funk","Carioca que saiu dos bailes de Honório Gurgel para as paradas internacionais com funk, pop e reggaeton.",["Kisses (2019)","Versions of Me (2022)"]],
+["Racionais MC's","Trap","Grupo paulistano de rap formado por Mano Brown, Ice Blue, Edi Rock e KL Jay. Retrata a vida nas periferias, e é a base de gerações do trap e do rap.",["Sobrevivendo no Inferno (1997)"]],
+["Emicida","Trap","Rapper paulistano que une rap, samba e ancestralidade. Um dos principais nomes do hip hop brasileiro.",["AmarElo (2019)"]],
+["Matuê","Trap","Cearense, um dos maiores nomes do trap nacional, com forte presença na produção independente.",["Máquina do Tempo (2020)","333 (2021)"]]
+];
+const P=[["Samba e bossa de domingo","Clássicos para uma tarde tranquila.","samba bossa nova clássicos"],["MPB para estudar","Letras e violões sem pressa.","MPB essencial"],["Sertanejo para a estrada","Do raiz ao universitário.","sertanejo mais tocadas"],["Baile funk","Do raiz ao funk atual.","funk brasileiro"],["Trap nacional","O som das novas gerações.","trap brasil"],["Música de resistência","Canções da época da ditadura.","MPB ditadura protesto"]];
+const C=[["Carmen Miranda","Foi uma das brasileiras mais famosas de Hollywood nos anos 1940."],["Samba é patrimônio","O samba de roda do Recôncavo Baiano foi reconhecido pela Unesco como Patrimônio da Humanidade em 2005."],["Bossa em 33 rotações","O álbum Chega de Saudade (1959) teve grande influência sobre o jazz norte-americano."],["Viola caipira","Dez cordas em cinco pares: é o instrumento símbolo da música caipira."],["Funk no mundo","O funk brasileiro influencia hoje artistas de países como Portugal, Inglaterra e Estados Unidos."],["Samba-enredo","Cada escola de samba escolhe um tema novo por ano, e a música é composta especialmente para o desfile."]];
+const Q=[
+["Qual música é lembrada como o primeiro samba gravado?",["Pelo Telefone","Aquarela do Brasil","Garota de Ipanema","Tico-Tico no Fubá"],0,"“Pelo Telefone” foi registrada em 1916 por Donga e Mauro de Almeida."],
+["Qual música de João Gilberto marca o nascimento da bossa nova?",["Águas de Março","Chega de Saudade","Construção","Alegria, Alegria"],1,"“Chega de Saudade” (1958/1959) é o ponto de partida da bossa nova."],
+["Que movimento de 1967 reuniu Caetano, Gil e Os Mutantes?",["Jovem Guarda","Manguebeat","Tropicália","Clube da Esquina"],2,"A Tropicália misturou guitarra elétrica, vanguarda e música popular brasileira."],
+["Quem lançou Clube da Esquina em 1972?",["Milton Nascimento","Roberto Carlos","Tim Maia","Raul Seixas"],0,"Milton Nascimento e Lô Borges assinam esse clássico da música mineira."],
+["Qual grupo de rap lançou Sobrevivendo no Inferno (1997)?",["Planet Hemp","Racionais MC's","Facção Central","Detentos do Rap"],1,"O disco é um marco do rap nacional e retrata a vida nas periferias."],
+["Qual sucesso de Michel Teló estourou no mundo em 2011?",["Fui Fazer um Cafuné","Ai Se Eu Te Pego","Sosseguei","Evidências"],1,"“Ai Se Eu Te Pego” foi hit em dezenas de países."],
+["Que estilo americano influenciou a batida do funk carioca?",["Miami bass","Country","Blues","Reggae"],0,"O Miami bass chegou aos bailes do Rio nos anos 1980 e 1990."],
+["Cartola é um dos fundadores de qual escola de samba?",["Portela","Mangueira","Beija-Flor","Império Serrano"],1,"Cartola ajudou a fundar a Estação Primeira de Mangueira em 1928."],
+["Que cantora ficou conhecida como a rainha da sofrência?",["Maiara","Marília Mendonça","Naiara Azevedo","Simone"],1,"Marília Mendonça popularizou o feminejo."],
+["Em que cidade americana nasceu o trap?",["Nova York","Atlanta","Chicago","Los Angeles"],1,"O trap surgiu em Atlanta e depois conquistou o Brasil."]
+];
+$("#tl").innerHTML=TL.map((e,k)=>`<li class="tr"><button aria-expanded="false"><b>${String(k+1).padStart(2,"0")}</b><em>${e[0]}</em><span>${e[1]}</span><i>▶</i><p>${e[2]}</p></button></li>`).join("");
+document.querySelectorAll(".tr button").forEach(b=>b.onclick=()=>{const p=b.parentElement,o=p.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+
+const keys=Object.keys(G);
+$("#genres").innerHTML=keys.map((k,i)=>{const g=G[k];return `<article class="gen${i?"":" open"}"><button aria-expanded="${!i}"><h3>${g.t}</h3><span>${i?"+":"–"}</span></button><div class="gb"><dl><dt>Origem</dt><dd>${g.o}</dd><dt>Características</dt><dd>${g.c}</dd><dt>Nomes-chave</dt><dd>${g.n}</dd></dl><div class="fact"><strong>Você sabia?</strong> ${g.f}</div></div></article>`}).join("");
+document.querySelectorAll(".gen>button").forEach(b=>b.onclick=()=>{const a=b.parentElement;document.querySelectorAll(".gen").forEach(x=>{const o=x===a&&!x.classList.contains("open");x.classList.toggle("open",o);x.firstChild.setAttribute("aria-expanded",o);x.firstChild.lastChild.textContent=o?"–":"+"})});
+
+const cats=["Todos","MPB","Sertanejo","Funk","Trap"];
+$("#chips").innerHTML=cats.map((c,i)=>`<button aria-pressed="${i==0}" data-c="${c}">${c}</button>`).join("");
+const ini=n=>n.replace(/[^A-Za-zÀ-ú ]/g,"").split(" ").map(w=>w[0]).slice(0,2).join("");
+function showA(c){$("#artists").innerHTML=A.filter(a=>c=="Todos"||a[1]==c).map(a=>`<article class="card"><div class="cover g-${a[1]}" aria-hidden="true">${ini(a[0])}</div><div class="in"><h3>${a[0]}</h3><p>${a[2]}</p><details><summary>Discos para ouvir</summary><ul>${a[3].map(d=>`<li>${d}</li>`).join("")}</ul></details></div></article>`).join("");
+document.querySelectorAll("#chips button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c==c))}
+document.querySelectorAll("#chips button").forEach(b=>b.onclick=()=>showA(b.dataset.c));showA("Todos");
+
+$("#pls").innerHTML=P.map(p=>`<div class="card pl"><h3>${p[0]}</h3><p>${p[1]}</p><a href="https://open.spotify.com/search/${encodeURIComponent(p[2])}" target="_blank" rel="noopener">Abrir no Spotify</a></div>`).join("");
+$("#curio").innerHTML=C.map(c=>`<div class="cu"><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join("");
+
+let i=0,s=0;
+function ask(){const q=Q[i],box=$("#quizbox");
+box.innerHTML=`<div class="dots">${Q.map((_,k)=>`<i class="${k<i?"on":""}"></i>`).join("")}</div><div class="q">${i+1}. ${q[0]}</div>${q[1].map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join("")}<p class="fb" aria-live="polite"></p>`;
+box.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const k=+b.dataset.k;
+box.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.k==q[2])x.classList.add("ok")});
+if(k==q[2])s++;else b.classList.add("no");
+box.querySelector(".fb").textContent=(k==q[2]?"Certo! ":"Quase. ")+q[3];
+const n=document.createElement("button");n.className="btn";n.textContent=i==Q.length-1?"Ver resultado":"Próxima pergunta";n.onclick=()=>{i++;i<Q.length?ask():end()};box.appendChild(n);n.focus()})}
+function end(){const m=s>=9?"Você é um mestre da música brasileira!":s>=6?"Muito bem, você manja do assunto.":s>=3?"Bom começo. Releia a linha do tempo e tente de novo.":"Hora de ouvir mais música brasileira!";
+$("#quizbox").innerHTML=`<div class="dots">${Q.map(()=>`<i class="on"></i>`).join("")}</div><div class="score">${s}/${Q.length}</div><p>${m}</p><button class="btn" id="again">Jogar de novo</button>`;
+$("#again").onclick=()=>{i=0;s=0;ask()}}
+ask();
+</script>
+</body>
+</html>
