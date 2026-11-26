@@ -12,7 +12,7 @@
 
 **Do lundu ao trap: mais de um século de música brasileira, com quiz para testar o que você aprendeu!**
 
-🔗 **[Acesse o site](https://gomes333.github.io/Brasil_em_Acordes/)**
+🔗 **[Acesse o site]( https://gomes333.github.io/Brasil-em-Acordes/)**
 
 </div>
 
